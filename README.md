@@ -33,18 +33,18 @@ Each paper opens a detail card with its citation history, influential-citation c
 <!-- TOP10:START -->
 | # | Paper | Year | Citations |
 |---:|---|:---:|---:|
-| 1 | [Survey of Numerical Methods for Trajectory Optimization](https://doi.org/10.2514/2.4231) <br><sub>John T. Betts</sub> | 1998 | 3,044 |
-| 2 | [Terminal Guidance System for Satellite Rendezvous](https://doi.org/10.2514/8.8704) <br><sub>W. H. Clohessy et al.</sub> | 1960 | 2,501 |
-| 3 | [Spacecraft Attitude Determination and Control](https://doi.org/10.1007/978-94-009-9907-7) <br><sub>James R. Wertz</sub> | 1978 | 2,291 |
-| 4 | [Space Mission Analysis and Design](https://doi.org/10.1007/978-94-011-2692-2) <br><sub>Wiley J. Larson et al.</sub> | 1992 | 2,259 |
-| 5 | [An introduction to the mathematics and methods of astrodynamics](https://openalex.org/W1511057778) <br><sub>Richard H. Battin</sub> | 1987 | 1,980 |
-| 6 | [A survey of attitude representation](https://openalex.org/W2467377838) <br><sub>Malcolm D. Shuster</sub> | 1993 | 1,972 |
-| 7 | [Satellite Communications in the New Space Era: A Survey and Future Challenges](https://doi.org/10.1109/comst.2020.3028247) <br><sub>Oltjon Kodheli et al.</sub> | 2020 | 1,967 |
-| 8 | [The evolution of orbits of artificial satellites of planets under the action of gravitational perturbations of external bodies](https://doi.org/10.1016/0032-0633(62)90129-0) <br><sub>M. L. Lidov</sub> | 1962 | 1,877 |
-| 9 | [Rocket Propulsion Elements](https://doi.org/10.1063/1.3066790) <br><sub>George P. Sutton et al.</sub> | 1950 | 1,770 |
-| 10 | [Fundamentals of Astrodynamics and Applications](https://openalex.org/W1666375428) <br><sub>David Vallado</sub> | 1997 | 1,760 |
+| 1 | [Survey of Numerical Methods for Trajectory Optimization](https://doi.org/10.2514/2.4231) <br><sub>John T. Betts</sub> | 1998 | 3,035 |
+| 2 | [Terminal Guidance System for Satellite Rendezvous](https://doi.org/10.2514/8.8704) <br><sub>W. H. Clohessy et al.</sub> | 1960 | 2,504 |
+| 3 | [Satellite Communications in the New Space Era: A Survey and Future Challenges](https://doi.org/10.1109/comst.2020.3028247) <br><sub>Oltjon Kodheli et al.</sub> | 2020 | 1,989 |
+| 4 | [The evolution of orbits of artificial satellites of planets under the action of gravitational perturbations of external bodies](https://doi.org/10.1016/0032-0633(62)90129-0) <br><sub>M. L. Lidov</sub> | 1962 | 1,867 |
+| 5 | [Collision frequency of artificial satellites: The creation of a debris belt](https://doi.org/10.1029/ja083ia06p02637) <br><sub>Donald J. Kessler et al.</sub> | 1978 | 1,796 |
+| 6 | [Spacecraft Attitude Determination and Control](https://doi.org/10.1007/978-94-009-9907-7) <br><sub>James R. Wertz</sub> | 1978 | 1,778 |
+| 7 | [Spacecraft Dynamics and Control: A Practical Engineering Approach](https://doi.org/10.1017/cbo9780511815652) <br><sub>Marcel J. Sidi</sub> | 1997 | 1,635 |
+| 8 | [A review of space robotics technologies for on-orbit servicing](https://doi.org/10.1016/j.paerosci.2014.03.002) <br><sub>Ángel Flores-Abad et al.</sub> | 2014 | 1,496 |
+| 9 | [Kalman Filtering for Spacecraft Attitude Estimation](https://doi.org/10.2514/3.56190) <br><sub>E. J. Lefferts et al.</sub> | 1982 | 1,492 |
+| 10 | [Space-Air-Ground Integrated Network: A Survey](https://doi.org/10.1109/comst.2018.2841996) <br><sub>Jiajia Liu et al.</sub> | 2018 | 1,433 |
 
-<sub>Auto-updated 2026-11-23 · 237,413 astronautics works indexed</sub>
+<sub>Auto-updated 2026-11-30 · 236,498 astronautics works indexed</sub>
 <!-- TOP10:END -->
 
 ## Fields covered
