@@ -33,18 +33,18 @@ Each paper opens a detail card with its citation history, influential-citation c
 <!-- TOP10:START -->
 | # | Paper | Year | Citations |
 |---:|---|:---:|---:|
-| 1 | [Survey of Numerical Methods for Trajectory Optimization](https://doi.org/10.2514/2.4231) <br><sub>John T. Betts</sub> | 1998 | 3,035 |
-| 2 | [Terminal Guidance System for Satellite Rendezvous](https://doi.org/10.2514/8.8704) <br><sub>W. H. Clohessy et al.</sub> | 1960 | 2,504 |
-| 3 | [Satellite Communications in the New Space Era: A Survey and Future Challenges](https://doi.org/10.1109/comst.2020.3028247) <br><sub>Oltjon Kodheli et al.</sub> | 2020 | 1,989 |
-| 4 | [The evolution of orbits of artificial satellites of planets under the action of gravitational perturbations of external bodies](https://doi.org/10.1016/0032-0633(62)90129-0) <br><sub>M. L. Lidov</sub> | 1962 | 1,867 |
-| 5 | [Collision frequency of artificial satellites: The creation of a debris belt](https://doi.org/10.1029/ja083ia06p02637) <br><sub>Donald J. Kessler et al.</sub> | 1978 | 1,796 |
-| 6 | [Spacecraft Attitude Determination and Control](https://doi.org/10.1007/978-94-009-9907-7) <br><sub>James R. Wertz</sub> | 1978 | 1,778 |
-| 7 | [Spacecraft Dynamics and Control: A Practical Engineering Approach](https://doi.org/10.1017/cbo9780511815652) <br><sub>Marcel J. Sidi</sub> | 1997 | 1,635 |
-| 8 | [A review of space robotics technologies for on-orbit servicing](https://doi.org/10.1016/j.paerosci.2014.03.002) <br><sub>Ángel Flores-Abad et al.</sub> | 2014 | 1,496 |
-| 9 | [Kalman Filtering for Spacecraft Attitude Estimation](https://doi.org/10.2514/3.56190) <br><sub>E. J. Lefferts et al.</sub> | 1982 | 1,492 |
-| 10 | [Space-Air-Ground Integrated Network: A Survey](https://doi.org/10.1109/comst.2018.2841996) <br><sub>Jiajia Liu et al.</sub> | 2018 | 1,433 |
+| 1 | [Survey of Numerical Methods for Trajectory Optimization](https://doi.org/10.2514/2.4231) <br><sub>John T. Betts</sub> | 1998 | 3,052 |
+| 2 | [Terminal Guidance System for Satellite Rendezvous](https://doi.org/10.2514/8.8704) <br><sub>W. H. Clohessy et al.</sub> | 1960 | 2,526 |
+| 3 | [Satellite Communications in the New Space Era: A Survey and Future Challenges](https://doi.org/10.1109/comst.2020.3028247) <br><sub>Oltjon Kodheli et al.</sub> | 2020 | 2,023 |
+| 4 | [The evolution of orbits of artificial satellites of planets under the action of gravitational perturbations of external bodies](https://doi.org/10.1016/0032-0633(62)90129-0) <br><sub>M. L. Lidov</sub> | 1962 | 1,877 |
+| 5 | [Collision frequency of artificial satellites: The creation of a debris belt](https://doi.org/10.1029/ja083ia06p02637) <br><sub>Donald J. Kessler et al.</sub> | 1978 | 1,826 |
+| 6 | [Spacecraft Attitude Determination and Control](https://doi.org/10.1007/978-94-009-9907-7) <br><sub>James Richard Wertz</sub> | 1978 | 1,802 |
+| 7 | [Spacecraft Dynamics and Control: A Practical Engineering Approach](https://doi.org/10.1017/cbo9780511815652) <br><sub>Marcel J. Sidi</sub> | 1997 | 1,661 |
+| 8 | [A review of space robotics technologies for on-orbit servicing](https://doi.org/10.1016/j.paerosci.2014.03.002) <br><sub>Ángel Flores-Abad et al.</sub> | 2014 | 1,508 |
+| 9 | [Kalman Filtering for Spacecraft Attitude Estimation](https://doi.org/10.2514/3.56190) <br><sub>E. J. Lefferts et al.</sub> | 1982 | 1,502 |
+| 10 | [Space-Air-Ground Integrated Network: A Survey](https://doi.org/10.1109/comst.2018.2841996) <br><sub>Jiajia Liu et al.</sub> | 2018 | 1,444 |
 
-<sub>Auto-updated 2026-11-30 · 236,498 astronautics works indexed</sub>
+<sub>Auto-updated 2026-12-07 · 235,968 astronautics works indexed</sub>
 <!-- TOP10:END -->
 
 ## Fields covered
